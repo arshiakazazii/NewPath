@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مسیر جدید | New Path</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>به مسیر جدید خوش آمدید</h1>
+        <p>با پاسخ به چند سوال و پرداخت هزینه، روتین شخصی‌سازی‌شده خود را دریافت کنید.</p>
+    </header>
+    <main>
+    <form id="questionnaire" action="https://formspree.io/f/mzzaybpq" method="POST">
+        <label>نام:
+            <input type="text" name="name" required>
+        </label>
+        <label>نام خانوادگی:
+            <input type="text" name="lastname" required>
+        </label>
+        <label>ایمیل:
+            <input type="email" name="email" required>
+        </label>
+        <label>شماره تلفن:
+            <input type="tel" name="phone" required>
+        </label>
+        <label>سن:
+            <input type="number" name="age" min="1" required>
+        </label>
+        <label>شغل:
+            <input type="text" name="job" required>
+        </label>
+        <label>ژانر مورد علاقه:
+            <input type="text" name="fav_genre" placeholder="مثلاً علمی، هنری، ورزشی ...">
+        </label>
+        <label>کتاب مورد علاقه:
+            <input type="text" name="fav_book" placeholder="نام کتاب یا نویسنده ...">
+        </label>
+        <label>تایم آزاد در روز (ساعت):
+            <input type="number" name="free_time" min="0" max="24" placeholder="مثلاً 2">
+        </label>
+        <label>ورزش مورد علاقه:
+            <input type="text" name="fav_sport" placeholder="مثلاً فوتبال، شنا ...">
+        </label>
+        <label>آیا رژیم غذایی خاصی دارید؟
+            <select name="diet">
+                <option value="ندارم">ندارم</option>
+                <option value="گیاهخواری">گیاهخواری</option>
+                <option value="وگان">وگان</option>
+                <option value="کتوژنیک">کتوژنیک</option>
+                <option value="سایر">سایر</option>
+            </select>
+        </label>
+        <label>علایق (چند گزینه را انتخاب کنید):
+            <div class="interests-group">
+                <label><input type="checkbox" name="interest" value="ورزش"> ورزش</label>
+                <label><input type="checkbox" name="interest" value="موسیقی"> موسیقی</label>
+                <label><input type="checkbox" name="interest" value="مطالعه"> مطالعه</label>
+                <label><input type="checkbox" name="interest" value="سفر"> سفر</label>
+                <label><input type="checkbox" name="interest" value="فیلم"> فیلم</label>
+                <label><input type="checkbox" name="interest" value="آشپزی"> آشپزی</label>
+                <label><input type="checkbox" name="interest" value="سایر" id="other-interest"> سایر</label>
+                <input type="text" name="interest_other" id="other-interest-text" placeholder="اگر سایر، لطفاً توضیح دهید ..." style="display:none; margin-top:8px;">
+            </div>
+        </label>
+        <button type="submit">ارسال اطلاعات</button>
+    </form>
+        <div id="routine-section" style="display:none;">
+            <h2>اطلاعات شما با موفقیت ارسال شد!</h2>
+            <p id="routine-result"></p>
+        </div>
+    </main>
+    <footer>
+        <p>تمام حقوق محفوظ است &copy; مسیر جدید</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
